@@ -1,0 +1,147 @@
+.navbar
+{
+    margin: auto;
+    width: 80%;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.logo
+{
+    width: 200px;
+    display: grid;
+    grid-template-columns: auto auto;
+}
+.logo img
+{
+    width: 80%;
+}
+
+.menu ul
+{
+    margin-top: 20px;
+    list-style: none;
+    display: flex;
+
+}
+.menu ul li a
+{
+        text-decoration: none;
+        margin: 7px;
+        color: #023047;
+}
+.home
+{
+
+    background-image: url(Image/clickerhappy-living-room-2732939_1920.jpg);
+    width: 100%;
+    height: 100vh;
+    border-bottom-left-radius:450px ;
+    margin-bottom: 80px;
+}
+.home-content
+{
+
+    width: 25%;
+    position: relative;
+    top: 100px;
+    left: 300px;
+    color: #023047;
+}
+.btn-home
+{
+    background-color: #023047;
+    padding: 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    color: white;
+    border: none;
+}
+.about
+{   
+    margin: auto;
+    width: 65%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.item-about
+{
+    flex: 0 0 calc(33.33333% - 30px);
+    text-align: center;
+  
+}
+.btn-about
+{
+    padding: 9px;
+    background-color: #023047;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.item-about:hover
+{
+    background-color: #023047 ;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+}
+.services
+{
+    display: grid;
+    grid-template-columns: auto auto;
+    width: 75%;
+    margin: auto;
+    padding: 30px;
+}
+.img-service
+{
+    width: 70%;
+}
+.img-service img
+{
+    width: 100%;
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 100px;
+}
+.contact-service
+{
+    width: 60%;
+    
+}
+.pages
+{
+    width: 75%;
+    background-color: antiquewhite;
+    margin: auto;
+    border-radius: 50px;
+    text-align: center;
+    padding: 30px;
+}
+.tetimonial
+{
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+}
+.container
+{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+   
+}
+.tetimonial .info
+{
+    display: flex;
+    width: 100px;
+}
+.tetimonial .info img
+{
+    width: 80%;
+    border-radius:50% ;
+}

@@ -1,0 +1,102 @@
+@media (max-width: 992px)
+{
+    .navbar
+    {
+        flex-direction: column;
+    }
+
+    .menu ul
+    {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .home-content
+    {
+        width: 60%;
+        left: 50px;
+    }
+
+    .item-about
+    {
+        flex: 0 0 calc(50% - 30px);
+    }
+
+    .services
+    {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .img-service,
+    .contact-service
+    {
+        width: 100%;
+    }
+
+    .container
+    {
+        flex-direction: column;
+    }
+}
+
+
+@media (max-width: 576px)
+{
+    .navbar
+    {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .logo
+    {
+        width: 150px;
+    }
+
+    .menu ul
+    {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .home
+    {
+        border-bottom-left-radius: 100px;
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    .home-content
+    {
+        width: 100%;
+        position: static;
+        text-align: center;
+    }
+
+    .about
+    {
+        width: 90%;
+    }
+
+    .item-about
+    {
+        flex: 0 0 100%;
+    }
+
+    .services
+    {
+        width: 90%;
+    }
+
+    .pages
+    {
+        width: 95%;
+        border-radius: 20px;
+    }
+
+    .tetimonial .info
+    {
+        width: 70px;
+    }
+}
